@@ -43,3 +43,26 @@ Dapatkan API Key gratis terlebih dahulu melalui [Google AI Studio](https://aistu
 
 ### 3. Alur Kerja Aplikasi
 Saat program dijalankan, Anda akan dipandu melalui langkah-langkah interaktif berikut:
+
+[Sistem mengambil 5 Tren Teratas Hari Ini]
+👇
+[User memilih nomor indeks Tren Berita]
+👇
+[User mengetik Niche Akun (Misal: Edukasi Karir, Humor Kantoran)]
+👇
+[AI Memproses Strategi Konten & Skrip]
+👇
+[File .docx otomatis terunduh dengan tatanan rapi]
+
+## 📁 Struktur Output Dokumen Word
+
+Dokumen `.docx` hasil ekspor telah diformat secara otomatis dengan panduan visual sebagai berikut:
+* **Judul Utama:** Menggunakan font *Calibri (20pt, Bold, Blue-Grey)* diletakkan di tengah.
+* **Sub-Heading (###):** Otomatis dikonversi menjadi judul bagian berwarna biru dengan spasi paragraf yang ideal.
+* **Penanda Waktu (00:00):** Baris yang mendeteksi durasi skrip otomatis dicetak tebal (*Bold*) untuk mempermudah proses *shooting/voiceover*.
+
+
+## 📈 Pengembangan Selanjutnya (Roadmap)
+* [ ] Integrasi langsung dengan TikTok & Instagram Graph API untuk analisis performa kompetitor.
+* [ ] Menambahkan fitur *Voice Synthesis* memanfaatkan library `gTTS` agar skrip bisa langsung bersuara.
+* [ ] Fitur *Multi-language output* (Konversi skrip otomatis ke bahasa daerah atau bahasa Inggris).
